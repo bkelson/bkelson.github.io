@@ -136,6 +136,14 @@
     },
     {
       "@type": "Question",
+      "name": "Why did Cap keep showing the old figure after a usage reset?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Versions before 1.0.2 could keep showing the earlier weekly figure after your usage was reset, for example with a promotional reset. Update to 1.0.2: quit Cap, open the new download, drag Cap onto Applications and choose Replace. If you cannot update yet, this clears Cap's saved reading (nothing else) and restarts it. Paste it into Terminal: pkill -x Cap; rm ~/.claude_usage_widget/live.json; open -a Cap"
+      }
+    },
+    {
+      "@type": "Question",
       "name": "Does Cap use up my usage?",
       "acceptedAnswer": {
         "@type": "Answer",
@@ -276,6 +284,7 @@ footer .legal{max-width:520px;line-height:1.5}
 </section>
 <section id="using" aria-labelledby="h-using">
 <h2 id="h-using">Using Cap</h2>
+<div class="qa" id="after-reset"><h3>Why did Cap keep showing the old figure after a usage reset?</h3><p>Versions before 1.0.2 could keep showing the earlier weekly figure after your usage was reset, for example with a promotional reset. Update to 1.0.2: quit Cap, open the new download, drag Cap onto Applications and choose Replace.</p><p>If you cannot update yet, this clears Cap&#39;s saved reading (nothing else) and restarts it. Paste it into Terminal: <code>pkill -x Cap; rm ~/.claude_usage_widget/live.json; open -a Cap</code></p></div>
 <div class="qa" id="uses-usage"><h3>Does Cap use up my usage?</h3><p>A little. Each check is a very small request on the smallest model, so the cost to your plan is negligible. Cap checks every 15 seconds while you're at your Mac and naps when you step away.</p></div>
 <div class="qa" id="sign-in-again"><h3>Will I have to sign in again?</h3><p>About once a month. Cap reads your numbers through your own Claude Code sign-in, and those last about 28 to 30 days. A week before yours ends, Cap shows a "Renew sign-in" button and sends a notification, and again two days before. Renewing takes one browser approval, about a minute. The early warning needs Claude Code 2.1.318 or later.</p><p>I'd like that to be less often. I've built and tested a once-a-year version, but I won't release it until I've confirmed that it fits Anthropic's guidelines and keeps your private information private. I've asked Anthropic and I'm waiting to hear back. Until then, Cap stores no key and no password.</p></div>
 <div class="qa" id="cant-find-claude"><h3>Why does Cap say it can't find Claude?</h3><p>Cap reads its numbers through Claude Code. Install Claude Code or the Claude desktop app, and Cap picks it up within a minute.</p></div>
