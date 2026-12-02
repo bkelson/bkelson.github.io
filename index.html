@@ -46,8 +46,8 @@
   "alternateName": "Cap, a usage tracker thingy for Claude",
   "description": "Free Mac menu bar app that tracks your Claude usage across chat and Claude Code: session and weekly limits, reset countdown, alerts you set.",
   "applicationCategory": "UtilitiesApplication",
-  "softwareVersion": "1.0.2",
-  "dateModified": "2026-11-30",
+  "softwareVersion": "1.1.0",
+  "dateModified": "2026-12-02",
   "operatingSystem": "macOS 13 or later (Apple silicon)",
   "url": "https://cap.kelson.ai/",
   "downloadUrl": "https://github.com/bkelson/cap/releases/latest",
@@ -669,7 +669,7 @@ picture{display:block}
   /* ---------- download ---------- */
   /* The installer's file name carries the version, so ask GitHub for the latest release's .dmg when the page loads.
      If that request fails, fall back to the last known file. The click itself stays instant (no waiting). */
-  var DMG_URL = 'https://github.com/bkelson/cap/releases/latest/download/Cap-1.0.2.dmg';
+  var DMG_URL = 'https://github.com/bkelson/cap/releases/latest/download/Cap-1.1.0.dmg';
   try {
     fetch('https://api.github.com/repos/bkelson/cap/releases/latest', { headers: { Accept: 'application/vnd.github+json' } })
       .then(function (r) { return r.ok ? r.json() : null; })
