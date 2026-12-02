@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Cap</title>
+    <link>https://cap.kelson.ai/</link>
+    <description>Updates for Cap, a usage tracker thingy for Claude.</description>
+    <language>en</language>
+    <item>
+      <title>Cap 1.2.0</title>
+      <pubDate>Wed, 02 Dec 2026 17:13:20 +0000</pubDate>
+      <sparkle:version>40</sparkle:version>
+      <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<style>
+body{font:13px -apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif;line-height:1.5;color:#241E1B;background:#FFF8F2;margin:14px 16px}
+h3{font-size:15px;margin:0 0 8px;color:#C4643F}
+p{margin:0 0 8px} ul{margin:4px 0 8px;padding-left:18px} li{margin:2px 0}
+a{color:#B5532F}
+@media (prefers-color-scheme:dark){body{color:#F2E9E2;background:#241E1B}a{color:#E58B66}}
+</style><h3>Cap 1.2.0</h3>
+<p><b>One-click updates.</b> From now on, updating Cap takes a single click.</p>
+<ul><li>Click <b>Install update</b> in Settings, Updates. Cap downloads the new version, checks that it is signed by me, and restarts.</li>
+<li>A second switch, <b>Install updates automatically</b>, is off until you turn it on.</li>
+<li>A cleaner install: a new installer disk icon, and Cap offers to eject the installer and move the download to the Trash.</li></ul>
+<p>If you are on 1.1.0 or older, update by hand this once: quit Cap, open the new download, drag Cap onto Applications and choose Replace.</p>]]></description>
+      <enclosure url="https://github.com/bkelson/cap/releases/download/v1.2.0/Cap-1.2.0.dmg" length="2194714" type="application/octet-stream" sparkle:edSignature="7+byofkvp8p09fRWTgEq28E2HK5hepfOQDw4x0qonjNBS4sL1NnspESauLLaAUyuI9hzu364qgZ61tORXqLKAw=="/>
+    </item>
+  </channel>
+</rss>

@@ -123,7 +123,23 @@
       "name": "Will macOS warn me when I open Cap?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only with its usual question for any app downloaded from the internet: click Open. Since version 1.0.1, Cap is signed with an Apple Developer ID and notarized by Apple. To update, quit Cap, open the new download, drag Cap onto Applications and choose Replace."
+        "text": "Only with its usual question for any app downloaded from the internet: click Open. Since version 1.0.1, Cap is signed with an Apple Developer ID and notarized by Apple."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I update Cap?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Open Cap's Settings, go to Updates and click Install update. A small red dot shows when there is one. Cap downloads the new version, checks that it is genuinely signed by me, and restarts itself as the new version. If the dot never appears, turn on \"Check for updates automatically\" in the same place, or click Check now."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why do I have to update by hand this once?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Versions before 1.2.0 can't install updates themselves, so they can't install the version that teaches Cap to. If you are on 1.1.0 or older, quit Cap, open the new download, drag Cap onto Applications and choose Replace. It is a one-time step. From 1.2.0 on, Cap updates itself with your OK."
       }
     },
     {
@@ -187,7 +203,7 @@
       "name": "What data does Cap collect or send?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "None of your usage figures or account details leave your Mac. Cap has no account and no analytics. The only request Cap makes itself is a daily update check to GitHub, and only if you turn that on. The privacy page lists exactly what Cap reads, writes and sends."
+        "text": "None of your usage figures or account details leave your Mac. Cap has no account and no analytics. The only requests Cap makes itself are a daily update check to cap.kelson.ai and, if you choose to install an update, the download from GitHub. The check is off until you turn it on. The privacy page lists exactly what Cap reads, writes and sends."
       }
     },
     {
@@ -279,7 +295,9 @@ footer .legal{max-width:520px;line-height:1.5}
 </section>
 <section id="installing" aria-labelledby="h-installing">
 <h2 id="h-installing">Installing</h2>
-<div class="qa" id="macos-warning"><h3>Will macOS warn me when I open Cap?</h3><p>Only with its usual question for any app downloaded from the internet: click Open. Since version 1.0.1, Cap is signed with an Apple Developer ID and notarized by Apple. To update, quit Cap, open the new download, drag Cap onto Applications and choose Replace. The <a href="https://github.com/bkelson/cap/blob/main/INSTALL.md">install guide</a> has the details.</p></div>
+<div class="qa" id="macos-warning"><h3>Will macOS warn me when I open Cap?</h3><p>Only with its usual question for any app downloaded from the internet: click Open. Since version 1.0.1, Cap is signed with an Apple Developer ID and notarized by Apple. The <a href="https://github.com/bkelson/cap/blob/main/INSTALL.md">install guide</a> has the details.</p></div>
+<div class="qa" id="how-to-update"><h3>How do I update Cap?</h3><p>Open Cap&rsquo;s Settings, go to Updates and click <strong>Install update</strong>. A small red dot shows when there is one. Cap downloads the new version, checks that it is genuinely signed by me, and restarts itself as the new version. If the dot never appears, turn on &ldquo;Check for updates automatically&rdquo; in the same place, or click <strong>Check now</strong>.</p></div>
+<div class="qa" id="update-by-hand"><h3>Why do I have to update by hand this once?</h3><p>Versions before 1.2.0 can&rsquo;t install updates themselves, so they can&rsquo;t install the version that teaches Cap to. If you are on 1.1.0 or older, quit Cap, open the new download, drag Cap onto Applications and choose <strong>Replace</strong>. It is a one-time step. From 1.2.0 on, Cap updates itself with your OK.</p></div>
 <div class="qa" id="safe"><h3>Is it safe to open?</h3><p>Cap is open source, so you can <a href="https://github.com/bkelson/cap">read all of the code</a> or build it yourself. Every release also lists a SHA-256 fingerprint on its release page, so you can check your download before you open it. Apple has also scanned it for known malware (notarization), which is not a review of what the app does.</p></div>
 </section>
 <section id="using" aria-labelledby="h-using">
@@ -293,7 +311,7 @@ footer .legal{max-width:520px;line-height:1.5}
 <section id="privacy" aria-labelledby="h-privacy">
 <h2 id="h-privacy">Privacy</h2>
 <div class="qa" id="password"><h3>Does Cap ask for my password?</h3><p>No. Cap never asks for, reads or stores your password or login token. If you're signed out, it starts Claude Code's own browser sign-in, and you sign in with Claude directly.</p></div>
-<div class="qa" id="data"><h3>What data does Cap collect or send?</h3><p>None of your usage figures or account details leave your Mac. Cap has no account and no analytics. The only request Cap makes itself is a daily update check to GitHub, and only if you turn that on. The <a href="https://github.com/bkelson/cap/blob/main/PRIVACY.md">privacy page</a> lists exactly what Cap reads, writes and sends.</p></div>
+<div class="qa" id="data"><h3>What data does Cap collect or send?</h3><p>None of your usage figures or account details leave your Mac. Cap has no account and no analytics. The only requests Cap makes itself are a daily update check to cap.kelson.ai and, if you choose to install an update, the download from GitHub. The check is off until you turn it on. The <a href="https://github.com/bkelson/cap/blob/main/PRIVACY.md">privacy page</a> lists exactly what Cap reads, writes and sends.</p></div>
 <div class="qa" id="website-tracking"><h3>Does this website track me?</h3><p>It counts visits and a few button clicks, like Download, with GoatCounter, which uses no cookies and stores no IP addresses or personal data. I use the counts to see what is useful. Cap, the app, has no analytics at all. The Donate button loads from Liberapay, which sees visitors to that page like any embedded button.</p></div>
 </section>
 <section id="help" aria-labelledby="h-help">
