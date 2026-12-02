@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Cap (test feed)</title>
+    <link>https://cap.kelson.ai/</link>
+    <description>Test updates for Cap. Not for general use.</description>
+    <language>en</language>
+    <item>
+      <title>Cap 1.2.1 (test)</title>
+      <pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
+      <sparkle:version>41</sparkle:version>
+      <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>Cap 1.2.1 (test build)</h3><p>This is a test update. If you can read this, release notes show in the update window.</p>]]></description>
+      <enclosure url="https://cap.kelson.ai/updates-test-3f9c1a/Cap-1.2.1.dmg" length="2041708" type="application/octet-stream" sparkle:edSignature="lMGx7P3SqQHJIFoSzISPPS/KPF4OU+Apcp++FhrETLQGlaADn2LIsBFYFpTlbAHky2lX2EpCPsQsbfB7jTtADg=="/>
+    </item>
+  </channel>
+</rss>
